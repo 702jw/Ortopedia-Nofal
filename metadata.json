@@ -1,0 +1,6 @@
+{
+  "name": "Ortopedia Nofal — Prótesis, Órtesis y Plantillas",
+  "description": "Laboratorio de órtesis, prótesis y plantillas ortopédicas a la medida en Guadalupe, Zacatecas. Agenda tu pre-valoración clínica en línea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
